@@ -56,7 +56,7 @@
 - [extension] Add Analytics extension to community catalog (#3296)
 - fix: interpolate multi-expression templates instead of returning None (#3208) (#3228)
 - feat(cli): honor SPECIFY_INIT_DIR in the specify CLI project resolver (#3186)
-- fix(extensions): resolve core-command dirs via _assets helpers (#3274) (#3287)
+- fix(extensions): resolve core-command dirs via \_assets helpers (#3274) (#3287)
 - fix: fall back to feature dir basename for empty CURRENT_BRANCH (#3026) (#3229)
 - feat(bug-fix): add label-driven bug-fix agentic workflow (#3258)
 - feat(workflows): add label-driven bug-test workflow (#3239) (#3257)
@@ -71,7 +71,7 @@
 - docs(toc): add Bundles and Authentication to the Reference nav (#3267)
 - fix(integrations): add zed to discovery catalog.json (#3266)
 - fix(integrations): cline hook note collapses onto instruction at EOF (#3263)
-- refactor: move workflow command handlers to workflows/_commands.py (PR-8/8) (#3159)
+- refactor: move workflow command handlers to workflows/\_commands.py (PR-8/8) (#3159)
 - chore: retire Roo Code integration — extension shut down (#3167) (#3212)
 - fix(bundle): allow 'catalog remove' by the same relative path used to add (#3242)
 - fix(workflows): reject bool max_iterations in while/do-while validation (#3237)
@@ -211,11 +211,11 @@
 - Add SicarioSpec Core preset to community catalog (#3102)
 - Update Game Narrative Writing preset to v1.1.0 (#3099)
 - feat: add PyPI publishing workflow and readme metadata (#2915)
-- refactor: move extension command handlers to extensions/_commands.py (PR-7/8) (#3014)
+- refactor: move extension command handlers to extensions/\_commands.py (PR-7/8) (#3014)
 - feat: add ZCode (Z.AI) integration (#3063)
 - fix(agent-context): support multiple context files safely (#2969)
 - Update DocGuard — CDD Enforcement extension to v0.27.0 (#3094)
-- fix(presets): use _repo_root() for bundled-core source-checkout fallback (#3086) (#3091)
+- fix(presets): use \_repo_root() for bundled-core source-checkout fallback (#3086) (#3091)
 - chore: release 0.11.4, begin 0.11.5.dev0 development (#3092)
 
 ## [0.11.4] - 2026-06-22
@@ -299,7 +299,7 @@
 ### Changed
 
 - fix: fail loudly when a fan-out 'items' expression does not resolve to a list (#2957)
-- refactor: move preset command handlers to presets/_commands.py (PR-6/8) (#2826)
+- refactor: move preset command handlers to presets/\_commands.py (PR-6/8) (#2826)
 - Update agent-parity-governance preset to v0.3.0 (#2982)
 - Update cross-platform-governance preset to v0.2.0 (#2983)
 - Add Data Model Diagram extension to community catalog (#2922)
@@ -348,7 +348,7 @@
 - docs: document spec persistence models (#2856)
 - chore(catalog): bump Linear Integration to v0.3.0 (repo renamed to spec-kit-linear-sync) (#2893)
 - chore: update DocGuard extension to v0.25.0 (#2707)
-- chore: remove unused open_github_url/_StripAuthOnRedirect from _github_http.py (#2883)
+- chore: remove unused open_github_url/\_StripAuthOnRedirect from \_github_http.py (#2883)
 - fix(catalogs): validate extension and preset catalog payload shape (#2621)
 - feat(integration): add status reporting (#2674)
 - chore: release 0.10.0, begin 0.10.1.dev0 development (#2904)
@@ -430,7 +430,7 @@
 - fix(cli): pin UTF-8 encoding on init-options and .extensionignore I/O (#2686)
 - docs: list Hermes in supported integrations table (#2768)
 - fix(copilot): resolve active spec template (#2765)
-- fix: add missing agent-context extension entries to Cline _expected_files (#2797)
+- fix: add missing agent-context extension entries to Cline \_expected_files (#2797)
 - Add spec-kit-linear extension to community catalog (#2795)
 - feat: add native Cline integration (#2508)
 - Update workflow-preset community catalog entry (#2756)
@@ -456,13 +456,13 @@
 ### Changed
 
 - Add support for SPECKIT_WORKFLOW_RUN_ID override (#2742)
-- feat: support SPECKIT_INTEGRATION_<KEY>_EXECUTABLE env var (#2743)
+- feat: support SPECKIT*INTEGRATION*<KEY>\_EXECUTABLE env var (#2743)
 - chore(deps): bump github/gh-aw-actions from 0.74.8 to 0.77.0 (#2754)
 - chore(deps): bump github/codeql-action from 4.35.5 to 4.36.0 (#2753)
 - fix: disable no-op issue reporting for catalog submission workflows (#2748)
 - Add confirmation prompt for URL-based extension installs (#2745)
 - fix: restrict community submission workflows to labeled event only (#2741)
-- feat(integrations): support SPECIFY_<KEY>_EXTRA_ARGS env var for agent subprocess flags (#2596)
+- feat(integrations): support SPECIFY\_<KEY>\_EXTRA_ARGS env var for agent subprocess flags (#2596)
 - chore: release 0.8.17, begin 0.8.18.dev0 development (#2737)
 
 ## [0.8.17] - 2026-05-28
@@ -485,7 +485,7 @@
 
 - docs: update landing page stats and branch naming convention (#2727)
 - feat(workflows): expose {{ context.run_id }} template variable (#2664)
-- fix: resolve __SPECKIT_COMMAND_*__ refs in preset skill rendering (#2717) (#2718)
+- fix: resolve **SPECKIT*COMMAND*\*** refs in preset skill rendering (#2717) (#2718)
 - Add Workflow Preset to community catalog (#2725)
 - fix: paths-only skips branch validation, setup-plan preserves existing plan (#2672)
 - docs: fix broken pipx homepage URLs to point to pipx.pypa.io (#2670)
@@ -545,7 +545,7 @@
 - Add Team Assign extension to community catalog (#2642)
 - refactor: migrate extension catalog stack parsing to shared base (#2576)
 - Update Architecture Workflow extension to v1.1.0 (#2588)
--  fix(workflow): support integration: auto to follow project's initialized AI (#2421)
+- fix(workflow): support integration: auto to follow project's initialized AI (#2421)
 - Add Superpowers Implementation Bridge extension to community catalog (#2586)
 - Add Interactive HTML Preview extension to community catalog (#2585)
 - chore: release 0.8.11, begin 0.8.12.dev0 development (#2584)
@@ -555,7 +555,7 @@
 
 ### Changed
 
-- refactor: extract _version.py from __init__.py (PR-3/8) (#2550)
+- refactor: extract \_version.py from **init**.py (PR-3/8) (#2550)
 - Add Time Machine extension to community catalog (#2580)
 - fix(powershell): ensure UTF-8 templates are written without BOM (#2280)
 - docs: document high-assurance spec workflow (#2518)
@@ -575,9 +575,9 @@
 - Add Agent Governance extension to community catalog (#2559)
 - Add Reqnroll BDD extension to community catalog (#2545)
 - fix(cli): harden extension registration and discovery workflows (#2499)
-- refactor: extract _assets.py and _utils.py from __init__.py (PR-2/8) (#2543)
+- refactor: extract \_assets.py and \_utils.py from **init**.py (PR-2/8) (#2543)
 - fix(opencode): use commands/ directory (plural) to match OpenCode docs (#2453)
-- refactor: extract _console.py from __init__.py (PR-1/8) (#2474)
+- refactor: extract \_console.py from **init**.py (PR-1/8) (#2474)
 - Fix constitution reference in README (#2491)
 - chore: release 0.8.9, begin 0.8.10.dev0 development (#2532)
 
@@ -591,7 +591,7 @@
 - Add install directory to docfx.json file references (#2522)
 - feat(catalog): add BrownKit (brownkit) community extension (#2510) (#2520)
 - fix(kiro-cli): replace literal $ARGUMENTS with prose fallback (#2482)
-- Preset: Add game-narrative-writing  preset to community catalog (#2454)
+- Preset: Add game-narrative-writing preset to community catalog (#2454)
 - docs: clarify CLI upgrade discovery (#2519)
 - fix: make template metadata line breaks markdownlint-safe (#2505)
 - refactor(catalogs): extract integration catalog config loading (#2497)
@@ -779,7 +779,7 @@
 - feat: register Blueprint in community catalog (#2252)
 - preset: Update preset-fiction-book-writing to community catalog -> v1.5.0 (#2256)
 - chore(deps): bump actions/upload-pages-artifact from 3 to 5 (#2251)
-- fix: add reference/*.md to docfx content glob (#2248)
+- fix: add reference/\*.md to docfx content glob (#2248)
 - chore: release 0.7.2, begin 0.7.3.dev0 development (#2247)
 
 ## [0.7.2] - 2026-04-16
@@ -990,22 +990,6 @@
 - docs: add AIDE extension demo to community projects (#1943)
 - fix(templates): add missing Assumptions section to spec template (#1939)
 
-## [0.4.0] - 2026-03-23
-
-### Changed
-
-- fix(cli): add allow_unicode=True and encoding="utf-8" to YAML I/O (#1936)
-- fix(codex): native skills fallback refresh + legacy prompt suppression (#1930)
-- feat(cli): embed core pack in wheel for offline/air-gapped deployment (#1803)
-- ci: increase stale workflow operations-per-run to 250 (#1922)
-- docs: update publishing guide with Category and Effect columns (#1913)
-- fix: Align native skills frontmatter with install_ai_skills (#1920)
-- feat: add timestamp-based branch naming option for `specify init` (#1911)
-- docs: add Extension Comparison Guide for community extensions (#1897)
-- docs: update SUPPORT.md, fix issue templates, add preset submission template (#1910)
-- Add support for Junie (#1831)
-- feat: migrate Codex/agy init to native skills workflow (#1906)
-
 ## [0.3.2] - 2026-03-19
 
 ### Changed
@@ -1191,7 +1175,7 @@
 
 ### Changed
 
-- fix: include 'src/**' path in release workflow triggers (#1646)
+- fix: include 'src/\*\*' path in release workflow triggers (#1646)
 
 ## [0.0.101] - 2026-02-19
 
@@ -1361,15 +1345,15 @@
 - Update CHANGELOG.md
 - Update agent configuration
 - Update scripts/powershell/create-new-feature.ps1
-- Update src/specify_cli/__init__.py
+- Update src/specify_cli/**init**.py
 - Create create-release-packages.ps1
 - Script changes
 - Update taskstoissues.md
 - Create taskstoissues.md
-- Update src/specify_cli/__init__.py
+- Update src/specify_cli/**init**.py
 - Update CONTRIBUTING.md
 - Potential fix for code scanning alert no. 3: Workflow does not contain permissions
-- Update src/specify_cli/__init__.py
+- Update src/specify_cli/**init**.py
 - Update CHANGELOG.md
 - Fixes #970
 - Fixes #975
@@ -1405,7 +1389,7 @@
 
 ### Changed
 
-- fix: include the latest changelog in the `GitHub Release`'s  body
+- fix: include the latest changelog in the `GitHub Release`'s body
 
 ## [0.0.76] - 2025-10-21
 
@@ -1442,7 +1426,7 @@
 - chore: fix path to powershell script in vscode settings
 - fix: correct `run_command` exit behavior and improve installation instructions (for `Amazon Q`) in `post-create.sh` + fix typos in `CONTRIBUTING.md`
 - chore: add `specify`'s github copilot chat settings to `devcontainer`
-- chore: add `devcontainer` support  to ease developer workstation setup
+- chore: add `devcontainer` support to ease developer workstation setup
 
 ## [0.0.72] - 2025-10-18
 
@@ -1464,7 +1448,7 @@
 - fix: broken media files
 - Update README.md
 - The function parameters lack type hints. Consider adding type annotations for better code clarity and IDE support.
-- - **Smart JSON Merging for VS Code Settings**: `.vscode/settings.json` is now intelligently merged instead of being overwritten during `specify init --here` or `specify init .`   - Existing settings are preserved   - New Spec Kit settings are added   - Nested objects are merged recursively   - Prevents accidental loss of custom VS Code workspace configurations
+- - **Smart JSON Merging for VS Code Settings**: `.vscode/settings.json` is now intelligently merged instead of being overwritten during `specify init --here` or `specify init .` - Existing settings are preserved - New Spec Kit settings are added - Nested objects are merged recursively - Prevents accidental loss of custom VS Code workspace configurations
 - Fix: incorrect command formatting in agent context file, refix #895
 
 ## [0.0.69] - 2025-10-15
@@ -1552,13 +1536,13 @@
 
 ### Changed
 
-- Update __init__.py
+- Update **init**.py
 - Consolidate Cursor naming
 - Update CHANGELOG.md
 - Git errors are now highlighted.
-- Update __init__.py
+- Update **init**.py
 - Refactor agent configuration
-- Update src/specify_cli/__init__.py
+- Update src/specify_cli/**init**.py
 - Update scripts/powershell/update-agent-context.ps1
 - Update AGENTS.md
 - Update templates/commands/implement.md
@@ -1622,10 +1606,10 @@
 
 - Update URLs to Contributing and Support Guides in Docs
 - fix: add UTF-8 encoding to file read/write operations in update-agent-context.ps1
-- Update __init__.py
-- Update src/specify_cli/__init__.py
+- Update **init**.py
+- Update src/specify_cli/**init**.py
 - docs: fix the paths of generated files (moved under a `.specify/` folder)
-- Update src/specify_cli/__init__.py
+- Update src/specify_cli/**init**.py
 - feat: support 'specify init .' for current directory initialization
 - feat: Add emacs-style up/down keys
 
@@ -1635,7 +1619,7 @@
 
 - Update CONTRIBUTING.md
 - Refine `plan-template.md` with improved project type detection, clarified structure decision process, and enhanced research task guidance.
-- Update __init__.py
+- Update **init**.py
 
 ## [0.0.53] - 2025-09-24
 
@@ -1745,23 +1729,23 @@
 - Update update-agent-context.ps1
 - Update package release
 - Update config
-- Update __init__.py
-- Update __init__.py
+- Update **init**.py
+- Update **init**.py
 - Remove Codex-specific logic in the initialization script
 - Update version rev
-- Update __init__.py
+- Update **init**.py
 - Enhance Codex support by auto-syncing prompt files, allowing spec generation without git, and documenting clearer /specify usage.
 - Consistency tweaks
 - Consistent step coloring
-- Update __init__.py
-- Update __init__.py
+- Update **init**.py
+- Update **init**.py
 - Quick UI tweak
 - Update package release
 - Limit workspace command seeding to Codex init and update Codex documentation accordingly.
 - Clarify Codex-specific README note with rationale for its different workflow.
 - Bump to 0.0.7 and document Codex support
 - Normalize Codex command templates to the scripts-based schema and auto-upgrade generated commands.
-- Fix remaining merge conflict markers in __init__.py
+- Fix remaining merge conflict markers in **init**.py
 - Add Codex CLI support with AGENTS.md and commands bootstrap
 
 ## [0.0.45] - 2025-09-19
@@ -1777,7 +1761,7 @@
 ### Changed
 
 - Update specify.md
-- Update __init__.py
+- Update **init**.py
 
 ## [0.0.43] - 2025-09-18
 
@@ -1915,11 +1899,11 @@
 ### Changed
 
 - Update config
-- Update __init__.py
+- Update **init**.py
 - Refactor with platform-specific constraints
 - Update README.md
 - Update CLI reference
-- Update __init__.py
+- Update **init**.py
 - refactor: extract Claude local path to constant for maintainability
 - fix: support Claude CLI installed via migrate-installer
 
